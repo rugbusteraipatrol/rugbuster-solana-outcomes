@@ -106,3 +106,20 @@ Balances can change after our run, so a re-run months later will differ at the m
 Everything in `data/` is public on-chain information: token mints and creator wallet addresses.
 
 Related: [RugBuster vs GoPlus Solana benchmark](https://github.com/rugbusteraipatrol/rugbuster-solana-goplus-benchmark).
+
+## Side wallets: what we looked for and what we found (2026-09-18, 300 tokens)
+
+Question: when the creator's own wallet never held the token but the token was traded (1,155
+such tokens), is the creator's allocation hidden in side wallets? Probe (`probe_side_wallets.py`):
+the first buyers of 300 such tokens, their wallet age, who funded them, and whether they sold.
+
+- 1,226 early buyers: 670 busy bot wallets (1,000+ transactions), 516 ordinary wallets, 40 fresh
+  wallets (30 or fewer transactions). Fresh wallets appear on 36 of 300 tokens, never more than two.
+- A buyer funded directly by the creator, or by the creator's own funder: 3 of 300 tokens.
+- 181 of 300 launches had three or more buyers within 5 seconds of creation: professional snipers.
+- Fresh wallets that did buy at launch sold within the hour in 27 of 40 cases. They behave like snipers.
+
+Conclusion: hidden creator allocations, as far as a funding trace can see them, are rare in this
+population. The launches with no creator position are mostly bot-sniped launches. Our rules had
+called 183 of these 300 GOOD. Side-wallet tracing is not the next big signal; sniper detection and
+the creator position together cover most of what happens in the first minute.
