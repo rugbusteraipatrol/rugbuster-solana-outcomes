@@ -116,7 +116,7 @@ the first buyers of 300 such tokens, their wallet age, who funded them, and whet
 - 1,226 early buyers: 670 busy bot wallets (1,000+ transactions), 516 ordinary wallets, 40 fresh
   wallets (30 or fewer transactions). Fresh wallets appear on 36 of 300 tokens, never more than two.
 - A buyer funded directly by the creator, or by the creator's own funder: 3 of 300 tokens.
-- 181 of 300 launches had three or more buyers within 5 seconds of creation: professional snipers.
+- 163 of 300 launches had three or more buyers within 5 seconds of creation, the pool account excluded: professional snipers. (An earlier count of 181 included the pool account.)
 - Fresh wallets that did buy at launch sold within the hour in 27 of 40 cases. They behave like snipers.
 
 Conclusion: hidden creator allocations, as far as a funding trace can see them, are rare in this
